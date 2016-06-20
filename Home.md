@@ -56,20 +56,7 @@ IMEI：用户手机设备号
 ***
 
 返回数据说明：state等于1的时候表示成功，否则失败
-### 4.1.2 注册
-接口url:Message/Login/register
-***
 
-上传参数（必填）：imei(手机串号)，username(用户名),password(密码),role（角色 0普通用户，1修理厂，2汽配档口）
-***
-
-返回参数类型：json
-***
-
-返回数据格式：{result:{state,description},data:{token}} 
-***
-
-返回数据说明：state等于1的时候表示成功，否则失败
 ### 4.1.2 注册
 接口url:Message/Login/register
 ***
