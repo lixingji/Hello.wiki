@@ -88,7 +88,7 @@ IMEI：用户手机设备号
 接口url:Message/Login/updateUserInfo
 ***
 
-上传参数（必填）：imei(手机串号)，token(令牌)，nickName(昵称),trueName(真实姓名),avatar（用户头像），gender(性别)，age(年龄)，signature（个性签名），phone(手机号)
+上传参数（除了说明是选填的，其他都必填）：imei(手机串号)，token(令牌)，nickName(选填。昵称),trueName(选填。真实姓名),avatar（选填。用户头像），gender(选填。性别)，age(选填。年龄)，signature（选填。个性签名），phone(选填。手机号)
 ***
 
 返回参数类型：json
@@ -98,3 +98,99 @@ IMEI：用户手机设备号
 ***
 
 返回数据说明：state等于1的时候表示成功，否则失败
+### 4.1.4 修改用户密码
+接口url:Message/Login/modifyPsw
+***
+
+上传参数（必填）：imei(手机串号)，token(令牌)，oldPsw(旧密码),newPsw(新密码)
+***
+
+返回参数类型：json
+***
+
+返回数据格式：{result:{state,description}} 
+***
+
+返回数据说明：state等于1的时候表示成功，否则失败
+### 4.1.5 查询用户详情
+接口url:Message/Login/queryUserInfo
+***
+
+上传参数（必填）：imei(手机串号)，token(令牌)，oldPsw(旧密码),newPsw(新密码)
+***
+
+返回参数类型：json
+***
+
+返回数据格式：{result:{state,description},data:{}} 
+***
+部分返回参数说明：avatar头像，signature个性签名,role角色（0普通用户，1修理厂，2汽配档口,3管理员）,lastLoginIp(最后一次登录ip)
+***
+
+返回数据说明：state等于1的时候表示成功，否则失败
+## 4.2 商店、品牌
+### 4.2.1 查询车辆品牌列表  普通游客可见
+接口url:Message/Shop/queryBrandList
+***
+
+上传参数（必填）：无
+***
+
+返回参数类型：json
+***
+
+返回数据格式：{result:{state,description},data:{}} 
+***
+部分返回参数说明：品牌数据都在data里，有三个字段返回，brandName 品牌名称，logoUrl 图标，id 品牌的id
+***
+
+返回数据说明：state等于1的时候表示成功，否则失败
+### 4.2.2 查询商店列表  普通游客可见
+接口url:Message/Shop/queryShopList
+***
+
+上传参数（必填）：type(类型。0表示全部，1表示新车件，2拆车件，3修理厂)， pageSize(每页显示条数，默认10),pageIndex(页码，从第0页开始)
+***
+
+返回参数类型：json
+***
+
+返回数据格式：{result:{state,description},data:{}} 
+***
+部分返回参数说明：品牌数据都在data里
+***
+
+返回数据说明：state等于1的时候表示成功，否则失败
+### 4.2.3 查询商店详情  若是查修理厂的详情,需要管理员在后台给用户授权才能访问
+接口url:Message/Shop/queryShopDetail
+***
+
+上传参数（必填）：token,imei,shopId(商店的id)
+***
+
+返回参数类型：json
+***
+
+返回数据格式：{result:{state,description},data:{}} 
+***
+部分返回参数说明：品牌数据都在data里,type(类型。0表示全部，1表示新车件，2拆车件，3修理厂)
+***
+
+返回数据说明：state等于1的时候表示成功，否则失败
+## 4.3 版本升级
+### 4.2.1 查询版本是否有升级
+接口url:Message/Index/appUpdate
+***
+
+上传参数（必填）：无
+***
+
+返回参数类型：json
+***
+
+返回数据格式：{版本信息} 
+***
+部分返回参数说明：versioncode内部版本号（如1），versionname（外部版本号，如V1.0）,downloadurl(软件下载地址),updatelog(更新日志)，coverversion（强制覆盖更新版本号，强制覆盖该版本之前的所有版本）
+***
+
+返回数据说明：无
