@@ -152,7 +152,7 @@ IMEI：用户手机设备号
 接口url:Message/Shop/queryShopDetail
 ***
 
-上传参数（必填）：token,imei,shopId(商店的id)
+上传参数（必填）：token,imei,shopId(商店的id),address(客户端定位的地址，如广东省广州市天河区)
 ***
 
 返回参数类型：json
@@ -164,8 +164,35 @@ IMEI：用户手机设备号
 ***
 
 返回数据说明：state等于1的时候表示成功，否则失败
-## 4.3 版本升级
-### 4.2.1 查询版本是否有升级
+## 4.3 统计详情记录
+### 4.3.1 查询统计列表  所有人可看
+接口url:Message/Shop/queryRecordList
+***
+
+上传参数（必填）：pageIndex(页码，从0开始)，pageSize(每页显示条数)
+***
+
+返回参数类型：json
+***
+
+返回数据格式：{data,result}
+***
+返回数据说明：id,shop_id,shop_name（店名）,count(点击总次数)
+### 4.3.2 查询统计记录详情  所有人可看
+接口url:Message/Shop/queryRecordDetail
+***
+
+上传参数（必填）：shopId
+***
+
+返回参数类型：json
+***
+
+返回数据格式：{data,result}
+***
+返回数据说明：count(点击总次数)，client_click_time(点击商店详情开始时间,时间戳),client_address(客户端地址)
+## 4.4 版本升级
+### 4.4.1 查询版本是否有升级
 接口url:Message/Index/appUpdate
 ***
 
