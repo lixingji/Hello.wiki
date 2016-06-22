@@ -103,7 +103,7 @@ IMEI：用户手机设备号
 接口url:Message/Login/queryUserInfo
 ***
 
-上传参数（必填）：imei(手机串号)，token(令牌)，oldPsw(旧密码),newPsw(新密码)
+上传参数（必填）：imei(手机串号)，token(令牌)
 ***
 
 返回参数类型：json
