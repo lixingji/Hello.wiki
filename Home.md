@@ -46,7 +46,7 @@ IMEI：用户手机设备号
 接口url:Message/Login/login
 ***
 
-上传参数（必填）：imei(手机串号)，username(用户名),password(密码)
+上传参数（必填）：username(用户名),password(密码)
 ***
 
 返回参数类型：json
@@ -61,7 +61,7 @@ IMEI：用户手机设备号
 接口url:Message/Login/register
 ***
 
-上传参数（必填）：imei(手机串号)，username(用户名),password(密码),role（角色 0普通用户，1修理厂，2汽配档口）
+上传参数（必填）：username(用户名),password(密码),role（角色 0普通用户，1修理厂，2汽配档口）
 ***
 
 返回参数类型：json
@@ -75,7 +75,7 @@ IMEI：用户手机设备号
 接口url:Message/Login/updateUserInfo
 ***
 
-上传参数（除了说明是选填的，其他都必填）：imei(手机串号)，token(令牌)，nickName(选填。昵称),trueName(选填。真实姓名),avatar（选填。用户头像），gender(选填。性别)，age(选填。年龄)，signature（选填。个性签名），phone(选填。手机号)
+上传参数（除了说明是选填的，其他都必填）：token(令牌)，nickName(选填。昵称),trueName(选填。真实姓名),avatar（选填。用户头像），gender(选填。性别)，age(选填。年龄)，signature（选填。个性签名），phone(选填。手机号)
 ***
 
 返回参数类型：json
@@ -89,7 +89,7 @@ IMEI：用户手机设备号
 接口url:Message/Login/modifyPsw
 ***
 
-上传参数（必填）：imei(手机串号)，token(令牌)，oldPsw(旧密码),newPsw(新密码)
+上传参数（必填）：token(令牌)，oldPsw(旧密码),newPsw(新密码)
 ***
 
 返回参数类型：json
@@ -103,7 +103,7 @@ IMEI：用户手机设备号
 接口url:Message/Login/queryUserInfo
 ***
 
-上传参数（必填）：imei(手机串号)，token(令牌)
+上传参数（必填）：token(令牌)
 ***
 
 返回参数类型：json
@@ -152,7 +152,7 @@ IMEI：用户手机设备号
 接口url:Message/Shop/queryShopDetail
 ***
 
-上传参数（必填）：token,imei,shopId(商店的id),address(客户端定位的地址，如广东省广州市天河区)
+上传参数（必填）：token,shopId(商店的id),address(客户端定位的地址，如广东省广州市天河区)
 ***
 
 返回参数类型：json
