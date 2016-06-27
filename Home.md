@@ -126,7 +126,7 @@ IMEI：用户手机设备号
 返回参数类型：json
 ***
 
-返回数据格式：{result:{state,description},data:{}} 
+返回数据格式：{result:{state,description},data:[]} 
 ***
 部分返回参数说明：品牌数据都在data里，有三个字段返回，brandName 品牌名称，logoUrl 图标，id 品牌的id
 ***
@@ -142,7 +142,7 @@ IMEI：用户手机设备号
 返回参数类型：json
 ***
 
-返回数据格式：{result:{state,description},data:{}} 
+返回数据格式：{result:{state,description},data:[]} 
 ***
 部分返回参数说明：品牌数据都在data里
 ***
@@ -161,6 +161,21 @@ IMEI：用户手机设备号
 返回数据格式：{result:{state,description},data:{}} 
 ***
 部分返回参数说明：品牌数据都在data里,type(类型。0表示全部，1表示新车件，2拆车件，3修理厂)
+***
+
+返回数据说明：state等于1的时候表示成功，否则失败
+### 4.2.4 搜索商店  所有人可搜
+接口url:Message/Shop/searchShop
+***
+
+上传参数（必填）：keyword(搜索的店名)
+***
+
+返回参数类型：json
+***
+
+返回数据格式：{result:{state,description},data:[]} 
+***
 ***
 
 返回数据说明：state等于1的时候表示成功，否则失败
