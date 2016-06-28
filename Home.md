@@ -2,7 +2,7 @@ Welcome to the 花未眠汽配 wiki!
 
 ***
 
-后台管理登录页：http://test.37service.com/index.php/Message/Index/login
+后台管理登录页：http://119.29.8.60/
 
 ***
 
@@ -40,7 +40,7 @@ IMEI：用户手机设备号
 md5
 端对端加密解密运算方式，待定。
 # 4. 接口定义
-所有接口的前缀都是：http://test.37service.com/index.php/
+所有接口的前缀都是：http://119.29.8.60/index.php/
 ## 4.1 用户
 ### 4.1.1 登录
 接口url:Message/Login/login
