@@ -136,7 +136,7 @@ md5
 接口url:Message/Shop/queryShopList
 ***
 
-上传参数（必填）：type(类型。0表示全部，1表示新车件，2拆车件，3修理厂)， pageSize(每页显示条数，默认10),pageIndex(页码，从第0页开始)
+上传参数（必填）：brandId(品牌id),type(类型。0表示全部，1表示新车件，2拆车件，3修理厂)， pageSize(每页显示条数，默认10),pageIndex(页码，从第0页开始)
 ***
 
 返回参数类型：json
