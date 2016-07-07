@@ -223,3 +223,30 @@ md5
 ***
 
 返回数据说明：无
+## 4.5 收藏
+### 4.5.1 收藏档口或者修理厂
+接口url:Message/Shop/collectShop
+***
+
+上传参数（必填）：token(用户已登录就要上传), imei（手机串号,必填）, shopId（商店id，必填）
+***
+
+返回参数类型：json
+***
+
+返回数据格式：{result}
+***
+返回数据说明：无
+### 4.5.2 收藏店铺列表
+接口url:Message/Shop/queryCollectList
+***
+
+上传参数（必填）：token(用户已登录就要上传), imei（手机串号，必填）
+***
+
+返回参数类型：json
+***
+
+返回数据格式：{result，data}
+***
+返回数据说明：无
