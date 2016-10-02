@@ -262,3 +262,65 @@ md5
 返回数据说明：无
 ***
 ![详情](http://119.29.8.60/data/collectlist.png)
+
+## 4.5 收藏
+### 4.5.1 收藏档口或者修理厂
+接口url:Message/Shop/collectShop
+***
+
+上传参数（必填）：token(用户已登录就要上传), imei（手机串号,必填）, shopId（商店id，必填）
+***
+
+返回参数类型：json
+***
+
+返回数据格式：{result}
+***
+返回数据说明：无
+***
+![详情](http://119.29.8.60/data/collectshop.png)
+### 4.5.2 收藏店铺列表
+接口url:Message/Shop/queryCollectList
+***
+
+上传参数（必填）：token(用户已登录就要上传), imei（手机串号，必填）
+***
+
+返回参数类型：json
+***
+
+返回数据格式：{result，data}
+***
+返回数据说明：无
+***
+![详情](http://119.29.8.60/data/collectlist.png)
+### 5.1 上传拨打电话记录 (用户拨打电话时，同时上传记录)
+接口url:Message/Index/postCallPhone
+***
+
+上传参数（必填）：shopId（商店id，必填）
+***
+
+返回参数类型：json
+***
+
+返回数据格式：{result，data}
+***
+返回数据说明：无
+***
+![详情](http://119.29.8.60/data/postcall.png)
+### 5.2 上传拨打电话记录 (用户拨打电话时，同时上传记录)
+接口url:Message/Index/postImei
+***
+
+上传参数（必填）：imei（手机串号）
+***
+
+返回参数类型：json
+***
+
+返回数据格式：{result，data}
+***
+返回数据说明：无
+***
+![详情](http://119.29.8.60/data/postImei.png)
