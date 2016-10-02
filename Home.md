@@ -73,8 +73,12 @@ md5
 ***
 
 返回数据说明：state等于1的时候表示成功，否则失败
-### 4.1.3 更新用户信息
-接口url:Message/Login/updateUserInfo(此接口没有用上)
+
+
+***
+![注册图解](http://119.29.8.60/data/register.png)
+### 4.1.3 更新用户信息(此接口没有用上)
+接口url:Message/Login/updateUserInfo
 ***
 
 上传参数（除了说明是选填的，其他都必填）：token(令牌)，nickName(选填。昵称),trueName(选填。真实姓名),avatar（选填。用户头像），gender(选填。性别)，age(选填。年龄)，signature（选填。个性签名），phone(选填。手机号)
@@ -101,7 +105,9 @@ md5
 ***
 
 返回数据说明：state等于1的时候表示成功，否则失败
-### 4.1.5 查询用户详情
+***
+![修改密码](http://119.29.8.60/data/modifyPsw.png)
+### 4.1.5 查询用户详情（此接口没有用到）
 接口url:Message/Login/queryUserInfo
 ***
 
@@ -134,6 +140,8 @@ md5
 ***
 
 返回数据说明：state等于1的时候表示成功，否则失败
+***
+![品牌](http://119.29.8.60/data/brandlist.png)
 ### 4.2.2 查询商店列表  普通游客可见
 接口url:Message/Shop/queryShopList
 ***
@@ -150,6 +158,8 @@ md5
 ***
 
 返回数据说明：state等于1的时候表示成功，否则失败
+***
+![品牌](http://119.29.8.60/data/shoplist.png)
 ### 4.2.3 查询商店详情  若是查修理厂的详情,需要管理员在后台给用户授权才能访问
 接口url:Message/Shop/queryShopDetail
 ***
