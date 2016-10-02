@@ -260,3 +260,5 @@ md5
 返回数据格式：{result，data}
 ***
 返回数据说明：无
+***
+![详情](http://119.29.8.60/data/collectlist.png)
