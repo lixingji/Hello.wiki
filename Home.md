@@ -176,18 +176,8 @@ md5
 ***
 
 返回数据说明：state等于1的时候表示成功，否则失败
-### 4.2.4 搜索商店  所有人可搜
-接口url:Message/Shop/searchShop
 ***
-
-上传参数（必填）：keyword(搜索的店名)
-***
-
-返回参数类型：json
-***
-
-返回数据格式：{result:{state,description},data:[]} 
-***
+![商店详情](http://119.29.8.60/data/shopd.png)
 ***
 
 返回数据说明：state等于1的时候表示成功，否则失败
@@ -205,7 +195,9 @@ md5
 返回数据格式：{data,result}
 ***
 返回数据说明：id,shop_id,shop_name（店名）,count(点击总次数)
-### 4.3.2 查询统计记录详情  所有人可看
+***
+![列表](http://119.29.8.60/data/recordlist.png)
+### 4.3.2 查询统计记录详情  所有人可看（基于上一接口列表，查询具体某个商店的详情）
 接口url:Message/Shop/queryRecordDetail
 ***
 
@@ -218,6 +210,8 @@ md5
 返回数据格式：{data,result}
 ***
 返回数据说明：count(点击总次数)，client_click_time(点击商店详情开始时间,时间戳),client_address(客户端地址)
+***
+![详情](http://119.29.8.60/data/recordlist.png)
 ## 4.4 版本升级
 ### 4.4.1 查询版本是否有升级
 接口url:Message/Index/appUpdate
