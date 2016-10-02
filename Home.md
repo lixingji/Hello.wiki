@@ -211,7 +211,7 @@ md5
 ***
 返回数据说明：count(点击总次数)，client_click_time(点击商店详情开始时间,时间戳),client_address(客户端地址)
 ***
-![详情](http://119.29.8.60/data/recordlist.png)
+![详情](http://119.29.8.60/data/recordd.png)
 ## 4.4 版本升级
 ### 4.4.1 查询版本是否有升级
 接口url:Message/Index/appUpdate
@@ -229,6 +229,8 @@ md5
 ***
 
 返回数据说明：无
+***
+![详情](http://119.29.8.60/data/version.png)
 ## 4.5 收藏
 ### 4.5.1 收藏档口或者修理厂
 接口url:Message/Shop/collectShop
@@ -243,6 +245,8 @@ md5
 返回数据格式：{result}
 ***
 返回数据说明：无
+***
+![详情](http://119.29.8.60/data/collectshop.png)
 ### 4.5.2 收藏店铺列表
 接口url:Message/Shop/queryCollectList
 ***
