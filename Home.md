@@ -74,7 +74,7 @@ md5
 
 返回数据说明：state等于1的时候表示成功，否则失败
 ### 4.1.3 更新用户信息
-接口url:Message/Login/updateUserInfo
+接口url:Message/Login/updateUserInfo(此接口没有用上)
 ***
 
 上传参数（除了说明是选填的，其他都必填）：token(令牌)，nickName(选填。昵称),trueName(选填。真实姓名),avatar（选填。用户头像），gender(选填。性别)，age(选填。年龄)，signature（选填。个性签名），phone(选填。手机号)
