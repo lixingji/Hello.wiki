@@ -262,7 +262,20 @@ md5
 返回数据说明：无
 ***
 ![详情](http://119.29.8.60/data/collectlist.png)
+### 4.5.3 取消收藏店铺
+接口url:Message/Shop/cancelCollectShop
+***
 
+上传参数（必填）：token(登陆令牌), imei（手机串号，必填），shopId(商店id,必填)
+***
+
+返回参数类型：json
+***
+
+返回数据格式：{result，data}
+***
+返回数据说明：无
+***
 ## 5 统计
 ### 5.1 上传拨打电话记录 (用户拨打电话时，同时上传记录)
 接口url:Message/Index/postCallPhone
